@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Menú Principal - Consultorio"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="32dp"/>
+
+    <Button
+        android:id="@+id/btnWifi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1. Detalles de WiFi"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnMaps"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="2. Ubicación (Maps)"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnRegistro"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="3. Registrar Paciente y Consulta"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnListaPacientes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="4. Visualizar Pacientes y Doctores"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnExplorador"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="5. Explorador de Tablas (SQLite)"/>
+
+</LinearLayout>
+
